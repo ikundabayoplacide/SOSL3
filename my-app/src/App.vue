@@ -1,7 +1,8 @@
 <script setup>
-import WorkshopPage from './components/WorkshopPage.vue'
+import Home from './views/Home.vue'
+import Navbar from './components/Navbar.vue'
 </script>
-
 <template>
-  <WorkshopPage />
+<Navbar/>
+<Home/>
 </template>
