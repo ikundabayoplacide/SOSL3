@@ -3,8 +3,8 @@
 <img src="../assets/images/visit.jpg" alt="logo" class="h-10">
 
 <ul class="flex gap-8 text-sm font-medium w-full justify-end items-center">
-<li> <a href="#" class="hover:text-yellow-300">  Home </a></li>
-<li><a href="#" class="hover:text-yellow-300"> About </a></li>
+<li> <a href="/" class="hover:text-yellow-300">  Home </a></li>
+<li><a href="/about" class="hover:text-yellow-300"> About </a></li>
 <li><a href="#" class="hover:text-yellow-300">Services </a></li>
 
 
